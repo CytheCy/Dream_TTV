@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dream-ttv"
+version = "0.1.0"
+description = "Context-aware prose to illustration storyboards for KDE"
+requires-python = ">=3.11"
+dependencies = ["PySide6>=6.6,<7"]
+
+[project.scripts]
+dream-ttv = "dream_ttv.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["dream_ttv*"]
