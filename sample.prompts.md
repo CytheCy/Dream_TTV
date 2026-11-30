@@ -20,16 +20,16 @@ Establish the imagined appliance, then move through ten consequences: gardening,
 
 ### Art direction
 
-A cohesive series of editorial cartoon illustrations for an explanatory animation. Clean shapes, expressive people, lightly textured shading, warm ivory background, teal and coral accents, free-floating cutaways and isolated objects where useful. Readable silhouettes and uncluttered compositions; widescreen 16:9.
+A cohesive series of editorial cartoon illustrations for an explanatory animation. Clean shapes, faceless transparent outline silhouettes for all people, lightly textured shading on objects and scenery, warm ivory background, teal and coral accents, free-floating cutaways and isolated objects where useful. Readable silhouettes and uncluttered compositions; widescreen 16:9.
 
 Use warm, approachable editorial cartoons rather than photorealistic evidence. Choose one clear visual mechanism per sentence. Screens contain object reconstructions only. Cutaways and floating models are an editorial visual language; the device does not create physical holograms.
 
 ### Recurring designs
 
 - Scanner: matte ivory rectangular appliance about the size of a desktop computer, teal corner panels, one dark circular sensor port; dark cable to an ordinary laptop when connected.
-- Gardener: dark curly hair, mustard overalls, teal gloves. Keep the garden layout and plants consistent within the gardening sequence.
-- Scanning technician: cropped dark hair, coral work jacket, charcoal trousers; compact unmarked van.
-- Older backyard couple: one person in a plum cardigan, one in a moss-green sweater; shared garden bench and small laptop table.
+- Gardener: faceless transparent silhouette with a mustard outer outline and clear interior. Keep the garden layout and plants consistent within the gardening sequence.
+- Scanning technician: faceless transparent silhouette with a coral outer outline and clear interior; compact unmarked van.
+- Older backyard couple: two faceless transparent silhouettes, one outlined in plum and one in moss green; shared garden bench and small laptop table.
 - House-history sequence: an older home with a distinctive chimney and porch, retained across historical versions.
 - Underground views: a narrow strip of intact surface establishes location; soil layers remain muted so roots, animals and recovered objects are readable.
 
@@ -45,6 +45,8 @@ Use warm, approachable editorial cartoons rather than photorealistic evidence. C
 - Spatial archives concern physical arrangements. Memories, voices, private intentions and complete recordings of human lives are not established by the prose.
 
 ### Constraint for every image
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -62,9 +64,11 @@ Introduce an imagined household-scale scanner and its substantial consumer cost.
 
 **Text-to-image prompt — copy this entire block**
 
-A shop counter holds a desktop-computer-sized imaging appliance beside an ordinary computer tower for scale. A casually dressed buyer studies it while opening a substantial savings box filled with plain metal coins; a modest delivery carton rests nearby. Emphasize the compact hardware and a considered household purchase, with no price tag. The device has a matte ivory rectangular case, teal corner panels and one dark circular sensor port.
+A shop counter holds a desktop-computer-sized imaging appliance beside an ordinary computer tower for scale. A faceless transparent buyer silhouette studies it while opening a substantial savings box filled with plain metal coins; a modest delivery carton rests nearby. Emphasize the compact hardware and a considered household purchase, with no price tag. The device has a matte ivory rectangular case, teal corner panels and one dark circular sensor port.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -94,6 +98,8 @@ Place a connected laptop and ivory-and-teal scanner at left, facing an intact st
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -118,9 +124,11 @@ Make clear that the entire story assumes solved scientific barriers.
 
 **Text-to-image prompt — copy this entire block**
 
-Inside a stylized research laboratory, three scientists work around a compact ivory-and-teal instrument, assembling a coherent experimental apparatus from a source chamber, directional assembly and receiving panel. Their relaxed, confident expressions suggest an imagined successful breakthrough. Use soft translucent particle dots only in a small explanatory inset, deliberately drawn as a conceptual diagram. Avoid presenting the imagined desktop technology as an existing scientific product.
+Inside a stylized research laboratory, three scientists work around a compact ivory-and-teal instrument, assembling a coherent experimental apparatus from a source chamber, directional assembly and receiving panel. Their relaxed, confident poses suggest an imagined successful breakthrough. Use soft translucent particle dots only in a small explanatory inset, deliberately drawn as a conceptual diagram. Avoid presenting the imagined desktop technology as an existing scientific product.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -150,6 +158,8 @@ Compose a gently elevated neighborhood view with an ivory-and-teal scanner and l
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -174,9 +184,11 @@ Shift the story from institutional equipment to everyday use.
 
 **Text-to-image prompt — copy this entire block**
 
-Create a wide transitional illustration with a glass research building receding on the left and a lively residential garden on the right. A casually dressed resident carries an ivory-and-teal desktop-sized scanner out toward neighbors gathered around a patio computer. Include a gardener, an older couple and a curious child. The emphasis is the crossing of a social threshold from specialist laboratories to familiar homes, rather than a technical demonstration.
+Create a wide transitional illustration with a glass research building receding on the left and a lively residential garden on the right. A faceless transparent resident silhouette carries an ivory-and-teal desktop-sized scanner out toward neighbors gathered around a patio computer. Include a gardener, an older couple and a curious child. The emphasis is the crossing of a social threshold from specialist laboratories to familiar homes, rather than a technical demonstration.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -202,9 +214,11 @@ Show that plant health includes the hidden roots.
 
 **Text-to-image prompt — copy this entire block**
 
-A gardener with dark curly hair, mustard overalls and teal gloves kneels beside a healthy-looking tomato plant. Present the garden as a clean soil cross-section: aboveground leaves occupy the upper third, while branching roots fill the lower half. The gardener's laptop displays a purely pictorial root reconstruction, and their gaze follows a sparse, stressed root region despite the attractive leaves. An ivory-and-teal scanner rests on the path.
+A faceless transparent gardener silhouette with a simple mustard outer outline kneels beside a healthy-looking tomato plant. Present the garden as a clean soil cross-section: aboveground leaves occupy the upper third, while branching roots fill the lower half. The gardener's laptop displays a purely pictorial root reconstruction, and their head is angled toward a sparse, stressed root region despite the attractive leaves. An ivory-and-teal scanner rests on the path.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -234,6 +248,8 @@ Use a close soil cutaway beneath two neighboring plants. Cream-colored branching
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -258,9 +274,11 @@ Visualize seasonal records of otherwise hidden growth.
 
 **Text-to-image prompt — copy this entire block**
 
-A gardener in mustard overalls sits beside a raised bed, studying a laptop that displays a large root silhouette and several smaller ghosted growth stages arranged behind it in depth. Outside the screen, an editorial sequence of matching soil slices shows tiny roots expanding into a dense network. Seasonal change appears through a blossom, a sunlit leaf and an autumn leaf, without calendar marks or interface text.
+A faceless transparent gardener silhouette with a simple mustard outer outline sits beside a raised bed, studying a laptop that displays a large root silhouette and several smaller ghosted growth stages arranged behind it in depth. Outside the screen, an editorial sequence of matching soil slices shows tiny roots expanding into a dense network. Seasonal change appears through a blossom, a sunlit leaf and an autumn leaf, without calendar marks or interface text.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -290,6 +308,8 @@ Inside a small greenhouse, a breeder carefully compares two potted plants with m
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -318,6 +338,8 @@ An ordinary patch of lawn forms a quiet upper strip. Beneath it, an editorial so
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -342,9 +364,11 @@ Show scanning becoming a recurring neighborhood service.
 
 **Text-to-image prompt — copy this entire block**
 
-On a suburban sidewalk, a technician with cropped dark hair, a coral work jacket and charcoal trousers unloads an ivory-and-teal scanner from an unmarked compact service van. Residents from several neighboring houses wait with familiar household objects. A simple ring of identical blank service tokens rests in one resident's hand as a pictorial metaphor for recurring access. Keep the houses and equipment more prominent than the transaction.
+On a suburban sidewalk, a faceless transparent technician silhouette with a simple coral outer outline unloads an ivory-and-teal scanner from an unmarked compact service van. Residents from several neighboring houses wait with familiar household objects. A simple ring of identical blank service tokens rests in one resident's hand as a pictorial metaphor for recurring access. Keep the houses and equipment more prominent than the transaction.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -370,9 +394,11 @@ Explain a whole-house three-dimensional contents inventory.
 
 **Text-to-image prompt — copy this entire block**
 
-Outside a modest two-story home, a coral-jacketed technician operates a scanner connected by a dark cable to a laptop. Above the laptop floats a deliberate editorial miniature of the house, with outer walls partially lifted away and small furnishings preserved in their actual spatial positions. Show a sofa, cupboard, attic chest and scattered possessions on different floors. The real house remains intact in the background.
+Outside a modest two-story home, a faceless transparent technician silhouette outlined in coral operates a scanner connected by a dark cable to a laptop. Above the laptop floats a deliberate editorial miniature of the house, with outer walls partially lifted away and small furnishings preserved in their actual spatial positions. Show a sofa, cupboard, attic chest and scattered possessions on different floors. The real house remains intact in the background.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -402,6 +428,8 @@ Frame a close editorial cutaway of old wooden floorboards and a narrow dusty cav
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -430,6 +458,8 @@ Arrange a small domestic room in a three-quarter cutaway, with a sofa, refrigera
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -454,9 +484,11 @@ Show scanning as a routine step when moving into an old home.
 
 **Text-to-image prompt — copy this entire block**
 
-A young household stands on the porch of a weathered home with moving boxes stacked beside them. A coral-jacketed technician scans the property from the front path. Present an editorial slice through the house and ground, revealing an attic trunk, an old glass bottle beneath a garden path and a small keepsake in a wall cavity. The new occupants lean forward with curiosity rather than alarm.
+A young household stands on the porch of a weathered home with moving boxes stacked beside them. A faceless transparent technician silhouette outlined in coral scans the property from the front path. Present an editorial slice through the house and ground, revealing an attic trunk, an old glass bottle beneath a garden path and a small keepsake in a wall cavity. The new occupants lean forward with curiosity rather than alarm.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -482,9 +514,11 @@ Introduce art whose important form exists inside a solid object.
 
 **Text-to-image prompt — copy this entire block**
 
-In a sculptor's studio, an artist with short silver hair and a clay-colored apron examines a plain gray stone block beside an ivory-and-teal scanner. A floating editorial cutaway of the block reveals an elegant carved hollow figure contained entirely beneath an unbroken exterior. Tools rest quietly on a bench without implying that the imaging device itself performs the carving. The artist's careful gaze establishes deliberate internal composition.
+In a sculptor's studio, a faceless transparent artist silhouette outlined in clay examines a plain gray stone block beside an ivory-and-teal scanner. A floating editorial cutaway of the block reveals an elegant carved hollow figure contained entirely beneath an unbroken exterior. Tools rest quietly on a bench without implying that the imaging device itself performs the carving. The artist's attentive posture establishes deliberate internal composition.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -514,6 +548,8 @@ Isolate a dull rectangular granite block on a low gallery plinth. Preserve one b
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -541,6 +577,8 @@ Explain viewing internal artwork from different directions.
 Two gallery visitors stand around a terminal beside a completely opaque stone sculpture. The terminal shows a pictorial three-dimensional interior city in a tilted view, with no interface writing. Around the stone, three small editorial thumbnails show the same bridges and towers from different angles, carefully maintaining their relative positions. One visitor turns a plain physical dial, suggesting control of the viewing angle without an instructional label.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -570,6 +608,8 @@ Present a single granite block in an editorial exploded-depth view: three parall
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -594,9 +634,11 @@ Connect hidden artwork to permanent architecture and wealthy patronage.
 
 **Text-to-image prompt — copy this entire block**
 
-Inside a spacious modern atrium, a collector in a tailored coral jacket stands with an architect beside a massive stone column. An editorial cutaway reveals a graceful internal sculpture embedded within the column's load-bearing mass; a second small composition sits within the broad foundation below. Aboveground finishes remain immaculate and unbroken. The generous room, refined furniture and commissioned architectural model imply private wealth without currency symbols.
+Inside a spacious modern atrium, a faceless transparent collector silhouette outlined in coral stands with an architect beside a massive stone column. An editorial cutaway reveals a graceful internal sculpture embedded within the column's load-bearing mass; a second small composition sits within the broad foundation below. Aboveground finishes remain immaculate and unbroken. The generous room, refined furniture and commissioned architectural model imply private wealth without currency symbols.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -622,9 +664,11 @@ Establish relaxed backyard wildlife observation by an older couple.
 
 **Text-to-image prompt — copy this entire block**
 
-At evening, an older couple sits together on a garden bench, one in a plum cardigan and the other in a moss-green sweater. An ivory-and-teal scanner faces their intact lawn, connected to a laptop on a small table. An editorial ground cutaway reveals a mole moving through its tunnel beneath the bench. Warm porch light and the couple's comfortable posture make this an ordinary shared pastime.
+At evening, an older couple sits together on a garden bench, one a faceless transparent silhouette outlined in plum and the other outlined in moss green. An ivory-and-teal scanner faces their intact lawn, connected to a laptop on a small table. An editorial ground cutaway reveals a mole moving through its tunnel beneath the bench. Warm porch light and the couple's comfortable posture make this an ordinary shared pastime.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -654,6 +698,8 @@ Beneath a backyard, create a clear soil cross-section containing a mole nesting 
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -681,6 +727,8 @@ Explain sharing live underground observations.
 Show three nature enthusiasts in separate cozy homes, arranged as softly framed vignettes around one central cutaway of an underground tunnel. Each person's laptop displays the same mole beside the same recognizable root fork, establishing a shared live view. Fine teal editorial connectors link the pictorial screens without letters or network icons. Keep the intact ground surface visible above the tunnel, emphasizing observation without excavation.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -710,6 +758,8 @@ Place an intact meadow above a careful editorial soil cutaway. Within one contin
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -738,6 +788,8 @@ A child with short dark curls and coral dungarees kneels beside a grandparent at
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -762,9 +814,11 @@ Introduce a home as a record of its own history.
 
 **Text-to-image prompt — copy this entire block**
 
-New homeowners stand in an old hallway with uneven plaster, a modern doorway and a broad patch of repaired masonry. An ivory-and-teal scanner and laptop sit nearby. Overlay a faint editorial outline of an earlier staircase ascending through the repaired area, while the present staircase remains solid elsewhere. Their thoughtful expressions and the overlapping architectural traces convey curiosity about earlier versions of their home.
+New homeowners stand in an old hallway with uneven plaster, a modern doorway and a broad patch of repaired masonry. An ivory-and-teal scanner and laptop sit nearby. Overlay a faint editorial outline of an earlier staircase ascending through the repaired area, while the present staircase remains solid elsewhere. Their attentive poses and the overlapping architectural traces convey curiosity about earlier versions of their home.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -794,6 +848,8 @@ Create a precise three-quarter cutaway of an old house. Warm brick outlines a se
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -822,6 +878,8 @@ Two architectural specialists work at a studio table with a physical house model
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -846,9 +904,11 @@ Show household history as an interactive spatial display.
 
 **Text-to-image prompt — copy this entire block**
 
-A family gathers around a tabletop screen displaying a pictorial three-dimensional model of their home. In a deliberate editorial overlay, several translucent earlier extensions align behind the current house like nested shells. Preserve the distinctive chimney and porch so the stages read as one building. A child touches the image of a vanished side room while an older relative recognizes it with an affectionate expression.
+A family gathers around a tabletop screen displaying a pictorial three-dimensional model of their home. In a deliberate editorial overlay, several translucent earlier extensions align behind the current house like nested shells. Preserve the distinctive chimney and porch so the stages read as one building. A child touches the image of a vanished side room while an older relative recognizes it with an affectionate leaning pose.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -878,6 +938,8 @@ During a modest renovation, a homeowner carefully places a small sealed tin cont
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -905,6 +967,8 @@ Establish recreational exploration of discarded urban landscapes.
 A small group of hobbyists walks across a reclaimed industrial lot with cracked paving, grasses and the remains of a brick factory wall. One carries an ivory-and-teal scanner on a wheeled cart while another checks a pictorial laptop view. An editorial ground slice reveals an old metal toy, a bottle and a buried machine component. Keep the atmosphere curious and recreational rather than an excavation or hazardous salvage operation.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -934,6 +998,8 @@ Several hobbyists sit around a cafe table with laptops and phones displaying mat
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -961,6 +1027,8 @@ Show expertise based on internal structure rather than surface appearance.
 A collector examines three opaque, mud-stained objects on a workbench beside pictorial internal reconstructions. One reveals a small gear train, another a coiled spring and another the hollow stem of an old bottle. The collector confidently points to the gear train while matching it to a clean mechanical toy on a nearby shelf. Prioritize cross-sectional structure and a thoughtful expression over generic computer interfaces.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -990,6 +1058,8 @@ At the entrance to a grassy former industrial property, an owner stands beside a
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -1018,6 +1088,8 @@ A broad afternoon view shows relaxed visitors strolling across a scenic reclaime
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -1042,9 +1114,11 @@ Reveal packaged contents while preserving sealed packaging.
 
 **Text-to-image prompt — copy this entire block**
 
-In a shop aisle with blank shelves and unmarked boxes, a shopper holds an unopened carton beside a small ivory-and-teal scanner on a trolley. An editorial cutaway shows a neatly folded toy inside the carton while one opaque corner and an intact seal remain visible. A pictorial screen repeats the toy's shape. The shopper's satisfied expression communicates inspection without physically opening the package.
+In a shop aisle with blank shelves and unmarked boxes, a shopper holds an unopened carton beside a small ivory-and-teal scanner on a trolley. An editorial cutaway shows a neatly folded toy inside the carton while one opaque corner and an intact seal remain visible. A pictorial screen repeats the toy's shape. The shopper's relaxed posture communicates inspection without physically opening the package.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -1074,6 +1148,8 @@ On a collector's table, arrange three sealed, identical plain mystery boxes. Edi
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -1102,6 +1178,8 @@ At a clean design workbench, a product designer compares a sealed plain capsule 
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -1126,9 +1204,11 @@ Bridge from retail surprises to personal gift giving.
 
 **Text-to-image prompt — copy this entire block**
 
-At a warm dining table, a gift giver slides a neatly wrapped coral parcel toward a smiling friend. An ivory-and-teal scanner sits nearby but is not the focus. A small editorial cutaway suggests indistinct folded material inside the parcel rather than an already recognizable present. Their expectant expressions and the intimate domestic setting shift the discussion from shopping to the pleasure of a gift whose final form remains a surprise.
+At a warm dining table, a gift giver slides a neatly wrapped coral parcel toward a friend leaning forward in welcome. An ivory-and-teal scanner sits nearby but is not the focus. A small editorial cutaway suggests indistinct folded material inside the parcel rather than an already recognizable present. Their expectant poses and the intimate domestic setting shift the discussion from shopping to the pleasure of a gift whose final form remains a surprise.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -1158,6 +1238,8 @@ A recipient holds an opened gift box while touching a small plain activation dis
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -1185,6 +1267,8 @@ Introduce deliberately cultivated life inside building materials.
 In a bright home, an owner and builder stand beside a finished interior wall. An editorial cutaway reveals pale branching fungal threads, fine plant roots and small moisture pockets within a carefully bounded living layer. Place a circular magnification inset of clustered microorganisms beside that layer, making clear that microbes are magnified rather than visible at room scale. A conventional outer wall finish remains visible around the cutaway.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -1214,6 +1298,8 @@ A homeowner holds a pictorial tablet beside an entirely intact interior wall. On
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -1241,6 +1327,8 @@ Make biological maintenance signals visually legible at a larger scale.
 Focus on a pictorial wall reconstruction displayed on a household computer. A dense healthy branching region appears teal, a sparse deteriorating region appears muted ochre, and a damp patch appears as a blue-tinted material pocket. Beside it, the physical wall remains intact. Keep the color differences broad and structural, without pretending the scanner resolves individual microorganisms or diagnoses specific diseases. The homeowner studies the comparison carefully.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -1270,6 +1358,8 @@ A homeowner in comfortable work clothes tends a house with a small watering vess
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -1294,9 +1384,11 @@ Show sharing internal wall ecosystems as a social hobby.
 
 **Text-to-image prompt — copy this entire block**
 
-Two neighbors sit at a kitchen table comparing tablets. One screen shows a branching internal wall network and the other a conventional flower bed, both entirely pictorial. Between them, several small floating editorial thumbnails show the different wall ecosystems of neighboring homes, with distinct branching patterns and moisture pockets. Their proud, friendly expressions and mugs of tea evoke the familiar exchange of garden photographs.
+Two neighbors sit at a kitchen table comparing tablets. One screen shows a branching internal wall network and the other a conventional flower bed, both entirely pictorial. Between them, several small floating editorial thumbnails show the different wall ecosystems of neighboring homes, with distinct branching patterns and moisture pockets. Their open, friendly poses and mugs of tea evoke the familiar exchange of garden photographs.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -1322,9 +1414,11 @@ Introduce a market for privacy when walls no longer conceal interiors.
 
 **Text-to-image prompt — copy this entire block**
 
-An anxious resident stands inside a simple home while, outside, a distant observer operates a small scanner. Keep the resident's activities ordinary and fully clothed. At the front door, a privacy consultant presents a house model containing layered internal moving panels. The model is sharp and solid, while a nearby pictorial reconstruction is fragmented, communicating a proposed privacy service rather than depicting a physical neutrino-proof shield.
+An anxious resident stands inside a simple home while, outside, a distant observer operates a small scanner. Keep the resident's activities ordinary and their silhouette transparent and without internal detail. At the front door, a privacy consultant presents a house model containing layered internal moving panels. The model is sharp and solid, while a nearby pictorial reconstruction is fragmented, communicating a proposed privacy service rather than depicting a physical neutrino-proof shield.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -1354,6 +1448,8 @@ Use an architectural cutaway of a home containing offset rotating partitions and
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -1378,9 +1474,11 @@ Show a personal warning of some active scans without overclaiming.
 
 **Text-to-image prompt — copy this entire block**
 
-Inside a comfortable living room, a resident notices a small unmarked detector resting on a side table. A restrained coral indicator glows on its surface as the resident turns toward a closed window. Outside in the distance, an anonymous scanner cart is partly visible. The resident remains clothed and calm. Keep the detector simple and avoid a force field, omniscient radar display or suggestion that every possible scan can be detected.
+Inside a comfortable living room, a resident notices a small unmarked detector resting on a side table. A restrained coral indicator glows on its surface as the resident turns toward a closed window. Outside in the distance, an anonymous scanner cart is partly visible. The resident remains a faceless transparent outline in a calm pose. Keep the detector simple and avoid a force field, omniscient radar display or suggestion that every possible scan can be detected.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -1410,6 +1508,8 @@ Present a clean elevated neighborhood view with two adjoining homes and their ga
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -1437,6 +1537,8 @@ Make remote scanning comparable to crossing a private threshold.
 A person operates a scanner from a public sidewalk beside a fully intact front gate. An editorial line representing their attempted view extends into the neighboring house, where it becomes a translucent trespasser's silhouette crossing the private doorway. The operator's physical feet stay clearly on the sidewalk. A resident and civic officer observe from the gate, establishing accountability without exposing private bodily details or showing an arrest.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -1466,6 +1568,8 @@ A resident scans a familiar house and mature garden from the same front-path pos
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -1494,6 +1598,8 @@ An older parent and an adult child gather around a tabletop display showing a th
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -1518,9 +1624,11 @@ Make family history spatially specific and emotionally recognizable.
 
 **Text-to-image prompt — copy this entire block**
 
-Show a large editorial cutaway reconstruction of an earlier family home suspended above a table. Inside it, a grandmother's armchair sits by a window, a mature tree stands outside where a modern path now lies, and an open cupboard contains a distinctive toy boat. Present the earlier occupants as faint, fully clothed memory silhouettes, clearly separate from the solid household objects recorded in the reconstruction.
+Show a large editorial cutaway reconstruction of an earlier family home suspended above a table. Inside it, a grandmother's armchair sits by a window, a mature tree stands outside where a modern path now lies, and an open cupboard contains a distinctive toy boat. Present the earlier occupants as faint, faceless transparent memory outlines with clear interiors and no internal detail, clearly separate from the solid household objects recorded in the reconstruction.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -1546,9 +1654,11 @@ Explain a voluntary shared archive rather than involuntary surveillance.
 
 **Text-to-image prompt — copy this entire block**
 
-At a community gathering in a modest hall, residents willingly place small pictorial house models onto a shared archive table. Some neighbors participate while others simply watch and retain their own models. Teal editorial connectors gather the donated models into a larger neighborhood arrangement on a screen. Warm expressions and visible individual choices communicate consent without signed forms, written agreements or surveillance cameras.
+At a community gathering in a modest hall, residents willingly place small pictorial house models onto a shared archive table. Some neighbors participate while others simply watch and retain their own models. Teal editorial connectors gather the donated models into a larger neighborhood arrangement on a screen. Welcoming poses and visible individual choices communicate consent without signed forms, written agreements or surveillance cameras.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -1578,6 +1688,8 @@ A future historian sits in a quiet archive examining a floating editorial cutawa
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -1605,6 +1717,8 @@ Unify the story around the loss of concealment by opaque surfaces.
 Compose a single house-shaped still life with an intact brick wall, closed cupboard, sealed parcel and patch of earth. Across the arrangement, a broad editorial transition from opaque surfaces to gentle cutaways reveals ordinary private possessions, a hidden toy and branching roots. A thoughtful resident stands beside a compact scanner, half curious and half concerned. Keep the material surfaces visually substantial even where the explanatory cutaway reveals their contents.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
@@ -1634,6 +1748,8 @@ Place a closed wooden chest, sealed clay vessel and shut household cupboard on a
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
 
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
+
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 
 **Continuity**
@@ -1661,6 +1777,8 @@ Conclude with effects spanning everyday life and institutions.
 Arrange a coherent neighborhood panorama around an ivory-and-teal scanner on a foreground table. A house contains architectural traces, a shop holds sealed mystery goods, a gallery shelters internal sculpture, a civic building faces a marked-by-shape property boundary, and a garden reveals roots and burrows. Use editorial cutaway windows to connect these consequences, balancing curiosity with the resident's privacy. A winding footpath unifies the composition as one shared society rather than disconnected icons.
 
 Draw one readable keyframe as a widescreen editorial cartoon with warm ivory negative space, teal and coral accents, clean silhouettes, soft directional daylight and lightly textured shading. Use a three-quarter view unless the scene specifies another framing, with the explanatory subject dominant and background detail subdued. Any visible scanner is a matte ivory desktop-sized box with teal corner panels and one dark circular port. Floating models and transparent sections are editorial illustrations of reconstructed information, not literal projections or visible neutrino beams.
+
+Render every person, including background figures, screen depictions and visible body parts, as a faceless transparent silhouette: a simple thin outer outline with a clear, unfilled interior showing the scene behind it. No facial features, hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. Use only pose, placement, scale and outline color to distinguish people and convey emotion. Keep objects and scenery fully rendered; transparency applies to people, not the entire image background.
 
 No words, letters, numbers, captions, labels, subtitles, logos, signatures, watermarks, readable interfaces, signage or speech bubbles anywhere in the image. Use pictorial shapes and objects to explain the idea; keep screens and surfaces free of writing.
 

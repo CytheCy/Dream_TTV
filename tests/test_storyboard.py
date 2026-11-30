@@ -5,7 +5,7 @@ from threading import Event, Thread
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import unittest
 
-from dream_ttv.direction import NO_TEXT, SHOT_SCHEMA
+from dream_ttv.direction import NO_TEXT, PEOPLE_STYLE, SHOT_SCHEMA
 from dream_ttv.provider import Client, Connection, GenerationError
 from dream_ttv.storyboard import Cancelled, Options, generate, validate_shots
 from dream_ttv.text import parse_document, split_sentences
@@ -76,9 +76,11 @@ class PipelineTests(unittest.TestCase):
         for _, data in client.calls:
             self.assertEqual(data['full_document'], self.source)
             self.assertEqual(len(data['sentence_map']), 3)
+            self.assertEqual(data['mandatory_people_constraint'], PEOPLE_STYLE)
         text = self.output.read_text()
         self.assertEqual(text.count('## Shot '), 3)
         self.assertEqual(text.count(NO_TEXT), 4)
+        self.assertEqual(text.count(PEOPLE_STYLE), 4)
         self.assertFalse(self.output.with_suffix('.partial.md').exists())
         self.assertNotIn('secret-for-tests', self.output.with_suffix('.checkpoint.json').read_text())
 
@@ -118,6 +120,14 @@ class PipelineTests(unittest.TestCase):
         client = FakeClient()
         generate('A different story.', self.output, self.connection, client=client)
         self.assertEqual(client.calls[0][0], 'production_bible')
+
+    def test_people_constraint_with_custom_style(self):
+        client = FakeClient()
+        generate(self.source, self.output, self.connection,
+                 Options(style='Watercolor on blue paper.'), client=client)
+        for _, data in client.calls:
+            self.assertEqual(data['mandatory_people_constraint'], PEOPLE_STYLE)
+        self.assertEqual(self.output.read_text().count(PEOPLE_STYLE), 4)
 
     def test_completed_checkpoint_needs_no_requests(self):
         generate(self.source, self.output, self.connection, client=FakeClient())

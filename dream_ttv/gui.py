@@ -127,7 +127,7 @@ class Window(QMainWindow):
         self.style.setMaximumHeight(90)
         self.style.setAccessibleName("Art direction")
         direction_layout.addWidget(self.style)
-        direction_layout.addWidget(QLabel("Every prompt includes a no-text constraint. Scene explanations and animation cues stay outside the image prompt."))
+        direction_layout.addWidget(QLabel("Every prompt requires faceless, transparent outline people and no text. Scene explanations and animation cues stay outside the image prompt."))
         layout.addWidget(self.direction_box)
 
         out = QHBoxLayout()

@@ -10,12 +10,12 @@ import tempfile
 from threading import Event
 from typing import Callable
 
-from .direction import (ANALYSIS_SCHEMA, ANALYSIS_TASK, DEFAULT_STYLE, NO_TEXT,
+from .direction import (ANALYSIS_SCHEMA, ANALYSIS_TASK, DEFAULT_STYLE, NO_TEXT, PEOPLE_STYLE,
                         SHOT_SCHEMA, SHOT_TASK)
 from .provider import Client, Connection, GenerationError
 from .text import Sentence, parse_document
 
-FORMAT_VERSION = 1
+FORMAT_VERSION = 2
 
 
 class Cancelled(GenerationError):
@@ -82,13 +82,13 @@ def markdown(state: dict, sentences: list[Sentence], complete: bool) -> str:
     lines.extend("- " + value for value in bible["recurring_elements"])
     lines += ["", "### Context and interpretation notes", ""]
     lines.extend("- " + value for value in bible["context_notes"])
-    lines += ["", "### Constraint for every image", "", NO_TEXT, "", "---", ""]
+    lines += ["", "### Constraint for every image", "", PEOPLE_STYLE, "", NO_TEXT, "", "---", ""]
     for shot in state["shots"]:
         sentence = sentences[shot["sentence_id"] - 1]
         lines += [f"## Shot {sentence.id:03d} · {sentence.section}", "", "**Source sentence**", "",
                   "> " + sentence.text, "", "**Visual explanation**", "", shot["intent"], "",
                   "**Text-to-image prompt — copy this entire block**", "",
-                  shot["prompt"].strip() + "\n\n" + NO_TEXT, "",
+                  shot["prompt"].strip() + "\n\n" + PEOPLE_STYLE + "\n\n" + NO_TEXT, "",
                   "**Continuity**", "", shot["continuity"], "", "**Animation cue**", "", shot["animation"], "", "---", ""]
     return "\n".join(lines)
 
@@ -153,7 +153,8 @@ def generate(source: str, output: Path, connection: Connection, options: Options
     check_cancel()
     client = client or Client(connection)
     reference = {"full_document": source, "sentence_map": [s.to_dict() for s in sentences],
-                 "user_art_direction": options.style, "mandatory_image_constraint": NO_TEXT}
+                 "user_art_direction": options.style, "mandatory_image_constraint": NO_TEXT,
+                 "mandatory_people_constraint": PEOPLE_STYLE}
     if state["analysis"] is None:
         progress("Analyzing the full document and planning visual continuity…", 0, len(sentences))
         state["analysis"] = ask(ANALYSIS_TASK, reference, ANALYSIS_SCHEMA, "production_bible", validate_analysis)

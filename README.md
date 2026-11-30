@@ -2,7 +2,7 @@
 
 A native Qt desktop app for Fedora KDE that turns prose into a series of detailed text-to-image prompts for an explanatory animation. It writes Markdown for review; it does not generate images.
 
-Open a UTF-8 `.txt` or `.md` file, check the sentence map, enter your OpenAI API key, and select **Generate prompts**. Each sentence gets a standalone illustration prompt, an explanation of its visual meaning, continuity notes, and an animation cue. Prompts prohibit words, numbers, labels, logos, watermarks and readable screens. This is a prompt constraint, not a guarantee about a future image model's output.
+Open a UTF-8 `.txt` or `.md` file, check the sentence map, enter your OpenAI API key, and select **Generate prompts**. Each sentence gets a standalone illustration prompt, an explanation of its visual meaning, continuity notes, and an animation cue. All people are faceless, transparent silhouettes with simple outer outlines and no internal detail; poses convey emotion. This requirement is included in planning, shot generation and every exported prompt, including when using custom art direction. Prompts prohibit words, numbers, labels, logos, watermarks and readable screens. This is a prompt constraint, not a guarantee about a future image model's output.
 
 ## Run on Fedora KDE
 

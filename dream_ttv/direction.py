@@ -2,9 +2,20 @@
 
 DEFAULT_STYLE = (
     "A cohesive series of editorial cartoon illustrations for an explanatory animation. "
-    "Clean shapes, expressive people, lightly textured shading, warm ivory background, "
+    "Clean shapes, faceless transparent outline silhouettes for all people, "
+    "lightly textured shading on objects and scenery, warm ivory background, "
     "teal and coral accents, free-floating cutaways and isolated objects where useful. "
     "Readable silhouettes and uncluttered compositions; widescreen 16:9."
+)
+
+PEOPLE_STYLE = (
+    "Render every person, including background figures, screen depictions and visible "
+    "body parts, as a faceless transparent silhouette: a simple thin outer outline "
+    "with a clear, unfilled interior showing the scene behind it. No facial features, "
+    "hair, skin, clothing details, internal lines, anatomy, shading or solid body fill. "
+    "Use only pose, placement, scale and outline color to distinguish people and "
+    "convey emotion. Keep objects and scenery fully rendered; transparency applies "
+    "to people, not the entire image background."
 )
 
 NO_TEXT = (
@@ -27,6 +38,10 @@ into concrete scenes, spatial relationships or clearly deliberate visual metapho
 No words, lettering, numbers, labels, logos, readable screens, speech bubbles or
 watermarks may appear inside an illustration. Explanations belong in review notes.
 Keep recurring characters, objects, materials, palette and visual conventions stable.
+All people must be faceless transparent outline silhouettes with clear interiors,
+including background figures, screen depictions and visible body parts. No facial
+features, hair, skin, clothing details, internal lines or solid fill. Convey emotion
+through pose only; distinguish recurring people by pose, scale and outline color.
 Every prompt must work alone in a fresh image generator with NO other context:
 repeat the relevant character descriptions, object design, world assumptions,
 palette, composition and illustration style. Never say 'same as before', 'as above',
@@ -36,7 +51,8 @@ palette, composition and illustration style. Never say 'same as before', 'as abo
 ANALYSIS_TASK = """Analyze the complete document to create a production bible.
 Explain the central premise and caveats, the narrative arc and how sections relate.
 Choose a coherent style consistent with the user's art direction. Define recurring
-people and objects with precise appearance, size and color. Establish visual
+people by pose, scale and outline color only, as faceless transparent silhouettes
+without internal detail. Define objects with precise appearance, size and color. Establish visual
 conventions for invisible processes, cutaways, physical scale and time. List
 context traps, pronoun resolutions and things images must NOT imply. Plan useful
 variety in composition while maintaining continuity. Do not write the shots yet."""
@@ -57,6 +73,8 @@ Each shot contains:
   must show pictorial imagery only. Represent prices, dates and legal ideas through
   physical context or metaphors, never text or numbers. No typography anywhere.
   Repeat the art direction and required recurring designs inside every prompt.
+  Explicitly describe all people as faceless transparent outline silhouettes with
+  clear unfilled interiors and no facial, hair, clothing or internal detail.
 - continuity: the exact visual details to maintain across adjacent shots.
 - animation: a feasible 3–6 second movement or transition using this still as a
   keyframe. The prompt itself is one still frame, not a list of successive actions.
